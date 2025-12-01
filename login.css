@@ -1,0 +1,547 @@
+:root {
+    --main-red: #FF2D54;
+    --dark-red: #D1003F;
+    --main-orange: #FF9500;
+    --dark-orange: #E07C00;
+    --text-dark: #2E2E3A;
+    --text-light: #F0F0F0;
+    --bg-color: #FFF5F7;
+    --card-bg: #FFFFFF;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: var(--bg-color);
+    color: var(--text-dark);
+    line-height: 1.6;
+}
+
+/* Шапка сайта */
+.header {
+    background-color: var(--card-bg);
+    padding: 20px 5%;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo-container {
+    margin-top: px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 15px;
+    flex-wrap: wrap;
+}
+
+.logo {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.logo-img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+h1 {
+    font-family: 'Chakra Petch', sans-serif;
+    font-size: 2.8rem;
+    font-weight: 700;
+    color: var(--text-dark);
+    margin-left: 20px;
+}
+
+.header {
+    width: 100%;
+    background: #fff; /* или ваш цвет фона */
+    padding: 15px 0;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1); /* необязательно */
+}
+
+.header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.logo-container {
+    display: flex;
+    align-items: center;
+    margin-right: auto; /* прижимает лого к левому краю */
+}
+
+.nav {
+    display: flex;
+    justify-content: center;
+    flex-grow: 1;
+    margin: 0 20px;
+}
+
+
+.user-profile {
+    margin-left: auto; /* прижимает профиль к правому краю */
+}
+
+.profile-link {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    color: #333;
+    font-family: 'Inter', sans-serif;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+.profile-link:hover {
+    color: #ff6b6b; /* или ваш цвет акцента */
+}
+
+.profile-link i {
+    font-size: 24px;
+    margin-right: 8px;
+}
+
+/* Навигация */
+.nav {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.nav-btn {
+    background-color: var(--card-bg);
+    color: var(--text-dark);
+    border: 2px solid var(--text-dark);
+    padding: 8px 20px;
+    font-weight: 600;
+    text-decoration: none;
+    border-radius: 30px;
+    font-size: 1rem;
+    transition: all 0.3s;
+}
+
+.nav-btn:hover {
+    background-color: var(--text-dark);
+    color: var(--card-bg);
+}
+
+.nav-btn.random {
+    background-color: var(--main-red);
+    color: var(--text-light);
+    border-color: var(--main-red);
+}
+
+.nav-btn.random:hover {
+    background-color: var(--dark-red);
+}
+
+/* Основной контент */
+.main-home {
+    max-width: 1400px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+/* Секции кухонь */
+.cuisine-section {
+    margin-bottom: 60px;
+}
+
+.cuisine-section .section-title {
+    font-family: 'Chakra Petch', sans-serif;
+    font-size: 2.2rem;
+    color: var(--text-dark);
+    margin-bottom: 25px;
+    text-align: center;
+    position: relative;
+    padding-bottom: 10px;
+}
+
+.cuisine-section .section-title::after {
+    content: '';
+    display: block;
+    width: 120px;
+    height: 4px;
+    background-color: var(--main-red);
+    margin: 15px auto 0;
+    border-radius: 2px;
+}
+
+/* Обертка для блюд и стрелки */
+.dishes-wrapper {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+/* Контейнер с блюдами */
+.dishes-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 25px;
+    flex-grow: 1;
+}
+
+/* Карточки блюд */
+.dish-card {
+    background-color: var(--card-bg);
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.dish-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.dish-image {
+    height: 200px;
+    background-size: cover;
+    background-position: center;
+}
+
+.dish-title {
+    font-family: 'Chakra Petch', sans-serif;
+    font-size: 1.4rem;
+    text-align: center;
+    padding: 18px 10px 12px;
+    color: var(--text-dark);
+}
+
+.dish-btn {
+    display: block;
+    background-color: var(--main-red);
+    color: var(--text-light);
+    text-align: center;
+    padding: 10px 0;
+    font-weight: 600;
+    text-decoration: none;
+    transition: background-color 0.3s;
+    font-size: 1.1rem;
+}
+
+.dish-btn:hover {
+    background-color: var(--dark-red);
+}
+
+/* Кнопка-стрелка */
+.arrow-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 60px;
+    height: 60px;
+    background-color: var(--main-orange);
+    color: var(--text-light);
+    border-radius: 50%;
+    text-decoration: none;
+    font-size: 1.5rem;
+    transition: all 0.3s;
+    flex-shrink: 0;
+}
+
+.arrow-btn:hover {
+    background-color: var(--dark-orange);
+    transform: scale(1.1);
+}
+
+/* Подвал сайта */
+.footer {
+    background-color: var(--text-dark);
+    color: var(--text-light);
+    padding: 30px 20px;
+    text-align: center;
+    margin-top: 50px;
+}
+
+.footer-content {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Адаптивные стили */
+@media (max-width: 1200px) {
+    .dishes-container {
+        grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+        gap: 20px;
+    }
+}
+
+@media (max-width: 992px) {
+    .dishes-wrapper {
+        flex-direction: column;
+        gap: 30px;
+    }
+    
+    .arrow-btn {
+        width: 100%;
+        border-radius: 30px;
+        height: 50px;
+    }
+}
+
+@media (max-width: 768px) {
+    h1 {
+        font-size: 2rem;
+    }
+    
+    .cuisine-section .section-title {
+        font-size: 1.8rem;
+    }
+    
+    .dishes-container {
+        grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+        gap: 15px;
+    }
+    
+    .dish-image {
+        height: 160px;
+    }
+    
+    .dish-title {
+        font-size: 1.2rem;
+        padding: 12px 10px 8px;
+    }
+    
+    .dish-btn {
+        padding: 8px 0;
+        font-size: 1rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .dishes-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .logo {
+        width: 60px;
+        height: 60px;
+    }
+    
+    h1 {
+        font-size: 1.8rem;
+        margin-left: 10px;
+    }
+    
+    .nav {
+        gap: 8px;
+    }
+    
+    .nav-btn {
+        padding: 6px 12px;
+        font-size: 0.9rem;
+    }
+}
+
+
+/* login.css - Стили только для страницы входа */
+
+/* Основные стили */
+.auth-main {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: calc(100vh - 200px);
+    padding: 40px 20px;
+    background-color: #FFF5F7;
+}
+
+.auth-section {
+    width: 100%;
+    max-width: 450px;
+    animation: fadeIn 0.5s ease-out;
+}
+
+.auth-container {
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    padding: 40px;
+    transition: transform 0.3s ease;
+}
+
+.auth-header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.auth-avatar {
+    font-size: 80px;
+    color: #FF2D54;
+    margin-bottom: 20px;
+}
+
+.auth-header h2 {
+    font-family: 'Chakra Petch', sans-serif;
+    font-size: 2rem;
+    color: #2E2E3A;
+    margin-bottom: 10px;
+}
+
+.auth-header p {
+    color: #2E2E3A;
+    opacity: 0.8;
+    font-size: 1rem;
+    line-height: 1.5;
+}
+
+/* Форма входа */
+.auth-form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.form-group label {
+    font-weight: 500;
+    color: #2E2E3A;
+    font-size: 0.95rem;
+    font-family: 'Inter', sans-serif;
+}
+
+.form-group input {
+    padding: 12px 15px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+    font-family: 'Inter', sans-serif;
+}
+
+.form-group input:focus {
+    outline: none;
+    border-color: #FF2D54;
+    box-shadow: 0 0 0 2px rgba(255, 45, 84, 0.2);
+}
+
+.auth-btn {
+    padding: 12px;
+    border: none;
+    border-radius: 6px;
+    font-weight: 600;
+    font-size: 1.1rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-align: center;
+    font-family: 'Chakra Petch', sans-serif;
+}
+
+.login-btn {
+    background-color: #FF2D54;
+    color: white;
+    width: 100%;
+    margin-top: 10px;
+}
+
+.login-btn:hover {
+    background-color: #D1003F;
+}
+
+/* Ссылка на регистрацию */
+.auth-footer {
+    margin-top: 15px;
+    text-align: center;
+    color: #2E2E3A;
+    opacity: 0.8;
+    font-size: 0.95rem;
+    font-family: 'Inter', sans-serif;
+}
+
+.register-link {
+    color: #FF9500;
+    text-decoration: none;
+    font-weight: 600;
+    transition: color 0.3s ease;
+}
+
+.register-link:hover {
+    color: #E07C00;
+    text-decoration: underline;
+}
+
+/* Сообщение об ошибке */
+.error-message {
+    background-color: #ffeeee;
+    border-left: 4px solid #FF2D54;
+    padding: 15px;
+    margin-bottom: 25px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #FF2D54;
+    border-radius: 0 6px 6px 0;
+    animation: shake 0.5s ease;
+    font-family: 'Inter', sans-serif;
+}
+
+.error-message i {
+    font-size: 1.2rem;
+}
+
+/* Анимации */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes shake {
+    0%, 100% { transform: translateX(0); }
+    20%, 60% { transform: translateX(-5px); }
+    40%, 80% { transform: translateX(5px); }
+}
+
+/* Адаптивные стили */
+@media (max-width: 600px) {
+    .auth-container {
+        padding: 30px 20px;
+    }
+    
+    .auth-avatar {
+        font-size: 60px;
+    }
+    
+    .auth-header h2 {
+        font-size: 1.8rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .auth-main {
+        padding: 20px 15px;
+    }
+    
+    .form-group input {
+        padding: 10px 12px;
+    }
+    
+    .auth-btn {
+        padding: 10px;
+    }
+}
